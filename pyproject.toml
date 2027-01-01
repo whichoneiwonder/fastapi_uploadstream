@@ -1,6 +1,6 @@
 [project]
 name = "fastapi_uploadstream"
-version = "0.1.1"
+version = "0.1.1.post1"
 description = "3rd party extension for streaming uploads in FastAPI"
 license = 'MIT'
 readme = "README.md"
@@ -19,7 +19,6 @@ classifiers = [
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -52,14 +51,17 @@ standard = [
     "fastapi[standard]>=0.116.1",
 ]
 docs = [
-    "sphinx>=9.0.0",
+    "sphinx>=9.2.0",
     "shibuya>=2025.1.0",
-    "myst-parser>=5.1.0",
+    "myst-parser>=5.2.1",
     "sphinx-pyproject>=0.3.0",
     "sphinx-autodoc2>=0.5.0",
     "sphinx-copybutton>=0.5.2",
     "sphinxext-opengraph[social-cards]>=0.13.0",
 ]
+
+[tool.uv.dependency-groups.docs]
+requires-python = ">=3.13"  # sphinx v9.2 requires Python 3.13+
 
 [tool.ruff]
 line-length = 120
